@@ -77,7 +77,7 @@ impl eframe::App for InstallerApp {
         self.poll_worker(&ctx);
         let t = strings(self.lang);
 
-        CentralPanel::default().show_inside(ui, |ui| {
+        CentralPanel::default().show(ui, |ui| {
             ui.horizontal(|ui| {
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                     if ui
