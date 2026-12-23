@@ -7,6 +7,10 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 10
+    ignore:
+      # adblock 0.13 changes the engine API: port the code before taking it.
+      - dependency-name: adblock
+        update-types: ["version-update:semver-minor", "version-update:semver-major"]
     groups:
       rust-production:
         patterns:
